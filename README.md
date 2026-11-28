@@ -3,6 +3,7 @@
 > *Target Categories: Resurrection (Reviving Dead Tech) & Overall Grand Prize*
 
 [![Live App](https://img.shields.io/badge/Live_Demo-necrocode--kiroween.vercel.app-00ff88?style=for-the-badge&logo=vercel)](https://necrocode-kiroween.vercel.app/)
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Watch_Video_Demo-red?style=for-the-badge&logo=youtube)](https://youtu.be/3XJvbHsKovE)
 [![Built with Kiro](https://img.shields.io/badge/Built_with-Kiro_IDE-black?style=for-the-badge&logo=gnometerminal)](https://kiro.dev)
 [![Parity Verified](https://img.shields.io/badge/Parity-100%25_Verified-emerald?style=for-the-badge)]()
 [![Model Context Protocol](https://img.shields.io/badge/MCP-Native_Server-blue?style=for-the-badge)]()
@@ -10,10 +11,22 @@
 
 ---
 
-## 🌐 Live Production Application
+## 🚀 Quick Links & Live Demonstration
 
-### 🔗 **[https://necrocode-kiroween.vercel.app/](https://necrocode-kiroween.vercel.app/)**
-*Click the link above to test instant 1-click legacy code resurrection, execute real in-browser V8 benchmarks, and download production-ready microservice bundles with zero configuration.*
+| Resource | Direct Link | Description |
+| :--- | :--- | :--- |
+| **🌐 Live Production Web App** | **[https://necrocode-kiroween.vercel.app/](https://necrocode-kiroween.vercel.app/)** | 1-Click interactive zombie code reviver, live V8 benchmark & microservice exporter |
+| **📺 Full Video Demonstration** | **[https://youtu.be/3XJvbHsKovE](https://youtu.be/3XJvbHsKovE)** | 2-minute architectural walkthrough with English voiceover & dynamic captions |
+| **🐙 GitHub Source Code** | **[https://github.com/developer-yasir/Necrocode-Kiroween](https://github.com/developer-yasir/Necrocode-Kiroween)** | Complete Next.js 14 codebase, Kiro specs, MCP server & Docker configurations |
+
+---
+
+## 📺 Video Walkthrough & Architectural Demo
+
+[![NecroCode YouTube Video Demo](https://img.youtube.com/vi/3XJvbHsKovE/maxresdefault.jpg)](https://youtu.be/3XJvbHsKovE)
+
+> ▶️ **[Click to Watch on YouTube: https://youtu.be/3XJvbHsKovE](https://youtu.be/3XJvbHsKovE)**  
+> *A high-definition walkthrough demonstrating how NecroCode analyzes legacy cyclomatic rot, formulates formal Kiro specs (`requirements.md`, `design.md`, `tasks.md`), executes 5,000 in-browser V8 parity tests, and bundles production-grade microservices.*
 
 ---
 
