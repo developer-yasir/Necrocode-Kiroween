@@ -1,0 +1,172 @@
+[Script Info]
+Title: NecroCode Kiroween - YouTube Style Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1356
+PlayResY: 762
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: YouTubeCC,Arial,15,&H00FFFFFF,&H000000FF,&H00000000,&H95000000,1,0,0,0,100,100,0,0,3,4,0,2,30,30,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.09,YouTubeCC,,0,0,100,,Over three trillion
+Dialogue: 0,0:00:01.14,0:00:01.64,YouTubeCC,,0,0,100,,dollars
+Dialogue: 0,0:00:01.57,0:00:02.08,YouTubeCC,,0,0,100,,of global
+Dialogue: 0,0:00:02.13,0:00:02.73,YouTubeCC,,0,0,100,,enterprise
+Dialogue: 0,0:00:02.78,0:00:03.43,YouTubeCC,,0,0,100,,infrastructure
+Dialogue: 0,0:00:03.59,0:00:04.09,YouTubeCC,,0,0,100,,powering
+Dialogue: 0,0:00:04.09,0:00:04.59,YouTubeCC,,0,0,100,,banking
+Dialogue: 0,0:00:04.50,0:00:05.15,YouTubeCC,,0,0,100,,mainframes
+Dialogue: 0,0:00:05.66,0:00:06.16,YouTubeCC,,0,0,100,,airline
+Dialogue: 0,0:00:06.11,0:00:06.74,YouTubeCC,,0,0,100,,reservation
+Dialogue: 0,0:00:06.79,0:00:07.44,YouTubeCC,,0,0,100,,networks
+Dialogue: 0,0:00:07.87,0:00:08.51,YouTubeCC,,0,0,100,,and healthcare
+Dialogue: 0,0:00:08.56,0:00:09.06,YouTubeCC,,0,0,100,,systems
+Dialogue: 0,0:00:09.10,0:00:09.60,YouTubeCC,,0,0,100,,relies
+Dialogue: 0,0:00:09.53,0:00:10.37,YouTubeCC,,0,0,100,,on decades-old
+Dialogue: 0,0:00:10.94,0:00:11.44,YouTubeCC,,0,0,100,,obsolete
+Dialogue: 0,0:00:11.48,0:00:12.11,YouTubeCC,,0,0,100,,codebases
+Dialogue: 0,0:00:12.16,0:00:12.98,YouTubeCC,,0,0,100,,in COBOL
+Dialogue: 0,0:00:13.03,0:00:13.68,YouTubeCC,,0,0,100,,Fortran
+Dialogue: 0,0:00:13.79,0:00:15.00,YouTubeCC,,0,0,100,,and vintage C
+Dialogue: 0,0:00:15.52,0:00:16.07,YouTubeCC,,0,0,100,,Engineering
+Dialogue: 0,0:00:16.12,0:00:17.43,YouTubeCC,,0,0,100,,teams dread modernizing
+Dialogue: 0,0:00:17.51,0:00:18.14,YouTubeCC,,0,0,100,,these systems
+Dialogue: 0,0:00:18.19,0:00:19.14,YouTubeCC,,0,0,100,,because traditional
+Dialogue: 0,0:00:19.19,0:00:20.07,YouTubeCC,,0,0,100,,AI hallucination
+Dialogue: 0,0:00:20.24,0:00:21.14,YouTubeCC,,0,0,100,,breaks financial
+Dialogue: 0,0:00:21.19,0:00:21.69,YouTubeCC,,0,0,100,,precision
+Dialogue: 0,0:00:21.74,0:00:22.34,YouTubeCC,,0,0,100,,and causes
+Dialogue: 0,0:00:22.39,0:00:23.04,YouTubeCC,,0,0,100,,catastrophic
+Dialogue: 0,0:00:23.20,0:00:23.85,YouTubeCC,,0,0,100,,regressions
+Dialogue: 0,0:00:24.82,0:00:25.71,YouTubeCC,,0,0,100,,Meet NecroCode
+Dialogue: 0,0:00:26.22,0:00:26.93,YouTubeCC,,0,0,100,,The Spec-Driven
+Dialogue: 0,0:00:26.98,0:00:28.04,YouTubeCC,,0,0,100,,Zombie Code Reviver
+Dialogue: 0,0:00:28.09,0:00:28.67,YouTubeCC,,0,0,100,,and Parity
+Dialogue: 0,0:00:28.72,0:00:29.37,YouTubeCC,,0,0,100,,Engine
+Dialogue: 0,0:00:29.57,0:00:30.62,YouTubeCC,,0,0,100,,built for the Kiroween
+Dialogue: 0,0:00:30.67,0:00:31.32,YouTubeCC,,0,0,100,,Hackathon
+Dialogue: 0,0:00:32.23,0:00:32.73,YouTubeCC,,0,0,100,,Instead
+Dialogue: 0,0:00:32.69,0:00:33.19,YouTubeCC,,0,0,100,,of naive
+Dialogue: 0,0:00:33.24,0:00:34.23,YouTubeCC,,0,0,100,,text translation
+Dialogue: 0,0:00:34.83,0:00:35.45,YouTubeCC,,0,0,100,,NecroCode
+Dialogue: 0,0:00:35.50,0:00:36.06,YouTubeCC,,0,0,100,,embraces
+Dialogue: 0,0:00:36.11,0:00:37.12,YouTubeCC,,0,0,100,,Kiro's Spec-Driven
+Dialogue: 0,0:00:37.17,0:00:37.82,YouTubeCC,,0,0,100,,Development
+Dialogue: 0,0:00:38.69,0:00:39.28,YouTubeCC,,0,0,100,,In our Hall of
+Dialogue: 0,0:00:39.33,0:00:40.08,YouTubeCC,,0,0,100,,the Dead
+Dialogue: 0,0:00:40.19,0:00:40.74,YouTubeCC,,0,0,100,,developers
+Dialogue: 0,0:00:40.79,0:00:41.45,YouTubeCC,,0,0,100,,can inspect
+Dialogue: 0,0:00:41.50,0:00:42.07,YouTubeCC,,0,0,100,,historical
+Dialogue: 0,0:00:42.12,0:00:42.62,YouTubeCC,,0,0,100,,production
+Dialogue: 0,0:00:42.64,0:00:43.17,YouTubeCC,,0,0,100,,archives
+Dialogue: 0,0:00:43.22,0:00:44.19,YouTubeCC,,0,0,100,,or drag and drop
+Dialogue: 0,0:00:44.24,0:00:44.90,YouTubeCC,,0,0,100,,any legacy
+Dialogue: 0,0:00:44.95,0:00:46.29,YouTubeCC,,0,0,100,,source file directly
+Dialogue: 0,0:00:47.11,0:00:47.74,YouTubeCC,,0,0,100,,NecroCode
+Dialogue: 0,0:00:47.79,0:00:48.30,YouTubeCC,,0,0,100,,performs
+Dialogue: 0,0:00:48.35,0:00:49.16,YouTubeCC,,0,0,100,,deep Abstract
+Dialogue: 0,0:00:49.21,0:00:49.72,YouTubeCC,,0,0,100,,Syntax
+Dialogue: 0,0:00:49.77,0:00:50.67,YouTubeCC,,0,0,100,,Tree analysis
+Dialogue: 0,0:00:51.16,0:00:51.81,YouTubeCC,,0,0,100,,calculating
+Dialogue: 0,0:00:51.88,0:00:52.53,YouTubeCC,,0,0,100,,cyclomatic
+Dialogue: 0,0:00:52.69,0:00:53.48,YouTubeCC,,0,0,100,,rot and flagging
+Dialogue: 0,0:00:53.53,0:00:54.03,YouTubeCC,,0,0,100,,critical
+Dialogue: 0,0:00:53.98,0:00:54.53,YouTubeCC,,0,0,100,,security
+Dialogue: 0,0:00:54.58,0:00:55.23,YouTubeCC,,0,0,100,,hazards
+Dialogue: 0,0:00:55.53,0:00:56.11,YouTubeCC,,0,0,100,,like SQL
+Dialogue: 0,0:00:56.16,0:00:56.71,YouTubeCC,,0,0,100,,injections
+Dialogue: 0,0:00:56.76,0:00:58.33,YouTubeCC,,0,0,100,,and stack buffer overflows
+Dialogue: 0,0:00:59.30,0:01:00.06,YouTubeCC,,0,0,100,,It dynamically
+Dialogue: 0,0:01:00.11,0:01:00.70,YouTubeCC,,0,0,100,,formulates
+Dialogue: 0,0:01:00.75,0:01:02.17,YouTubeCC,,0,0,100,,formal Kiro specifications
+Dialogue: 0,0:01:02.53,0:01:03.18,YouTubeCC,,0,0,100,,requirements
+Dialogue: 0,0:01:03.41,0:01:04.06,YouTubeCC,,0,0,100,,architecture
+Dialogue: 0,0:01:04.11,0:01:04.71,YouTubeCC,,0,0,100,,design
+Dialogue: 0,0:01:04.76,0:01:05.31,YouTubeCC,,0,0,100,,and tasks
+Dialogue: 0,0:01:05.36,0:01:06.39,YouTubeCC,,0,0,100,,before synthesizing
+Dialogue: 0,0:01:06.61,0:01:07.11,YouTubeCC,,0,0,100,,a single
+Dialogue: 0,0:01:07.07,0:01:08.10,YouTubeCC,,0,0,100,,line of code
+Dialogue: 0,0:01:08.70,0:01:09.71,YouTubeCC,,0,0,100,,Watch this 1979
+Dialogue: 0,0:01:09.76,0:01:10.26,YouTubeCC,,0,0,100,,1979
+Dialogue: 0,0:01:10.27,0:01:11.21,YouTubeCC,,0,0,100,,1979 punchcard-era
+Dialogue: 0,0:01:11.34,0:01:11.85,YouTubeCC,,0,0,100,,Fortran
+Dialogue: 0,0:01:11.90,0:01:12.53,YouTubeCC,,0,0,100,,trajectory
+Dialogue: 0,0:01:12.58,0:01:13.23,YouTubeCC,,0,0,100,,simulation
+Dialogue: 0,0:01:13.31,0:01:13.81,YouTubeCC,,0,0,100,,resurrect
+Dialogue: 0,0:01:13.80,0:01:14.74,YouTubeCC,,0,0,100,,into modern
+Dialogue: 0,0:01:15.00,0:01:15.65,YouTubeCC,,0,0,100,,memory-safe
+Dialogue: 0,0:01:15.72,0:01:16.62,YouTubeCC,,0,0,100,,Rust with Tokio
+Dialogue: 0,0:01:16.67,0:01:17.49,YouTubeCC,,0,0,100,,and Serde
+Dialogue: 0,0:01:18.18,0:01:18.70,YouTubeCC,,0,0,100,,Dangerous
+Dialogue: 0,0:01:18.75,0:01:20.24,YouTubeCC,,0,0,100,,GOTO loops and unencapsulated
+Dialogue: 0,0:01:20.55,0:01:21.05,YouTubeCC,,0,0,100,,globals
+Dialogue: 0,0:01:21.06,0:01:21.74,YouTubeCC,,0,0,100,,are completely
+Dialogue: 0,0:01:21.79,0:01:22.44,YouTubeCC,,0,0,100,,eliminated
+Dialogue: 0,0:01:22.91,0:01:23.41,YouTubeCC,,0,0,100,,replaced
+Dialogue: 0,0:01:23.40,0:01:24.22,YouTubeCC,,0,0,100,,with pure
+Dialogue: 0,0:01:24.38,0:01:24.88,YouTubeCC,,0,0,100,,testable
+Dialogue: 0,0:01:24.88,0:01:25.38,YouTubeCC,,0,0,100,,functions
+Dialogue: 0,0:01:25.42,0:01:27.02,YouTubeCC,,0,0,100,,and strict schema validation
+Dialogue: 0,0:01:28.00,0:01:28.75,YouTubeCC,,0,0,100,,Here is our core
+Dialogue: 0,0:01:28.80,0:01:29.45,YouTubeCC,,0,0,100,,innovation
+Dialogue: 0,0:01:29.90,0:01:30.65,YouTubeCC,,0,0,100,,The Dual-Execution
+Dialogue: 0,0:01:31.02,0:01:31.52,YouTubeCC,,0,0,100,,Parity
+Dialogue: 0,0:01:31.44,0:01:32.09,YouTubeCC,,0,0,100,,Chamber
+Dialogue: 0,0:01:32.82,0:01:33.62,YouTubeCC,,0,0,100,,We mathematically
+Dialogue: 0,0:01:33.75,0:01:34.31,YouTubeCC,,0,0,100,,certify
+Dialogue: 0,0:01:34.36,0:01:35.15,YouTubeCC,,0,0,100,,that resurrected
+Dialogue: 0,0:01:35.20,0:01:35.85,YouTubeCC,,0,0,100,,microservices
+Dialogue: 0,0:01:36.13,0:01:36.63,YouTubeCC,,0,0,100,,produce
+Dialogue: 0,0:01:36.55,0:01:37.05,YouTubeCC,,0,0,100,,one-to-one
+Dialogue: 0,0:01:37.06,0:01:37.58,YouTubeCC,,0,0,100,,identical
+Dialogue: 0,0:01:37.63,0:01:38.13,YouTubeCC,,0,0,100,,outputs
+Dialogue: 0,0:01:38.07,0:01:39.32,YouTubeCC,,0,0,100,,with zero regression
+Dialogue: 0,0:01:40.17,0:01:40.67,YouTubeCC,,0,0,100,,Clicking
+Dialogue: 0,0:01:40.59,0:01:41.60,YouTubeCC,,0,0,100,,Run Live Benchmark
+Dialogue: 0,0:01:41.65,0:01:42.23,YouTubeCC,,0,0,100,,executes
+Dialogue: 0,0:01:42.28,0:01:43.06,YouTubeCC,,0,0,100,,five thousand
+Dialogue: 0,0:01:43.11,0:01:43.99,YouTubeCC,,0,0,100,,real iterations
+Dialogue: 0,0:01:44.04,0:01:44.54,YouTubeCC,,0,0,100,,directly
+Dialogue: 0,0:01:44.54,0:01:45.32,YouTubeCC,,0,0,100,,in the browser's
+Dialogue: 0,0:01:45.37,0:01:46.45,YouTubeCC,,0,0,100,,V8 V8 engine
+Dialogue: 0,0:01:46.67,0:01:47.17,YouTubeCC,,0,0,100,,tracking
+Dialogue: 0,0:01:47.14,0:01:47.71,YouTubeCC,,0,0,100,,wall-clock
+Dialogue: 0,0:01:47.76,0:01:48.41,YouTubeCC,,0,0,100,,execution
+Dialogue: 0,0:01:48.51,0:01:49.57,YouTubeCC,,0,0,100,,down to zero point
+Dialogue: 0,0:01:49.62,0:01:50.86,YouTubeCC,,0,0,100,,zero eight microseconds
+Dialogue: 0,0:01:51.03,0:01:51.81,YouTubeCC,,0,0,100,,per operation
+Dialogue: 0,0:01:51.86,0:01:52.36,YouTubeCC,,0,0,100,,delivering
+Dialogue: 0,0:01:52.37,0:01:53.48,YouTubeCC,,0,0,100,,an eleven point seven
+Dialogue: 0,0:01:53.53,0:01:54.37,YouTubeCC,,0,0,100,,times latency
+Dialogue: 0,0:01:54.42,0:01:54.92,YouTubeCC,,0,0,100,,speedup
+Dialogue: 0,0:01:54.89,0:01:55.44,YouTubeCC,,0,0,100,,and saving
+Dialogue: 0,0:01:55.49,0:01:56.04,YouTubeCC,,0,0,100,,ninety-one
+Dialogue: 0,0:01:56.09,0:01:56.59,YouTubeCC,,0,0,100,,percent
+Dialogue: 0,0:01:56.53,0:01:57.18,YouTubeCC,,0,0,100,,RAM
+Dialogue: 0,0:01:57.80,0:01:58.45,YouTubeCC,,0,0,100,,Finally
+Dialogue: 0,0:01:58.79,0:01:59.29,YouTubeCC,,0,0,100,,clicking
+Dialogue: 0,0:01:59.21,0:01:59.71,YouTubeCC,,0,0,100,,Export
+Dialogue: 0,0:01:59.68,0:02:00.18,YouTubeCC,,0,0,100,,Production
+Dialogue: 0,0:02:00.23,0:02:01.03,YouTubeCC,,0,0,100,,Bundle generates
+Dialogue: 0,0:02:01.08,0:02:01.58,YouTubeCC,,0,0,100,,a complete
+Dialogue: 0,0:02:01.62,0:02:02.12,YouTubeCC,,0,0,100,,deployment
+Dialogue: 0,0:02:02.16,0:02:02.66,YouTubeCC,,0,0,100,,package
+Dialogue: 0,0:02:02.60,0:02:03.10,YouTubeCC,,0,0,100,,containing
+Dialogue: 0,0:02:03.13,0:02:03.78,YouTubeCC,,0,0,100,,multi-stage
+Dialogue: 0,0:02:03.86,0:02:04.51,YouTubeCC,,0,0,100,,Dockerfiles
+Dialogue: 0,0:02:05.18,0:02:05.93,YouTubeCC,,0,0,100,,GitHub Actions
+Dialogue: 0,0:02:05.98,0:02:07.02,YouTubeCC,,0,0,100,,CI pipelines
+Dialogue: 0,0:02:07.23,0:02:08.17,YouTubeCC,,0,0,100,,unit tests
+Dialogue: 0,0:02:08.22,0:02:09.57,YouTubeCC,,0,0,100,,and native Kiro MCP
+Dialogue: 0,0:02:09.62,0:02:10.27,YouTubeCC,,0,0,100,,configurations
+Dialogue: 0,0:02:11.55,0:02:12.65,YouTubeCC,,0,0,100,,Bury the rot
+Dialogue: 0,0:02:13.21,0:02:13.71,YouTubeCC,,0,0,100,,Resurrect
+Dialogue: 0,0:02:13.69,0:02:14.44,YouTubeCC,,0,0,100,,the logic
+Dialogue: 0,0:02:15.16,0:02:15.81,YouTubeCC,,0,0,100,,Experience
+Dialogue: 0,0:02:15.89,0:02:16.49,YouTubeCC,,0,0,100,,NecroCode
+Dialogue: 0,0:02:16.54,0:02:18.56,YouTubeCC,,0,0,100,,live on Vercel today

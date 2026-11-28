@@ -37,4 +37,7 @@ next-env.d.ts
 *.wmv
 *.wav
 *.mp4
+*.xml
+*.jsonl
+words-synced.json
 

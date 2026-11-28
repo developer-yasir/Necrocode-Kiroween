@@ -1,59 +1,628 @@
 1
-00:00:01,000 --> 00:00:07,500
-Over $3 trillion of global enterprise infrastructure relies on decades-old, obsolete codebases in COBOL, Fortran, and C.
+00:00:00,100 --> 00:00:01,093
+Over three trillion
 
 2
-00:00:08,000 --> 00:00:14,200
-Engineering teams dread modernizing these systems because traditional AI hallucination breaks financial precision.
+00:00:01,143 --> 00:00:01,643
+dollars
 
 3
-00:00:14,800 --> 00:00:20,500
-Meet NecroCode: The Spec-Driven Zombie Code Reviver and Parity Engine, built for the Kiroween Hackathon.
+00:00:01,577 --> 00:00:02,086
+of global
 
 4
-00:00:21,200 --> 00:00:25,800
-Instead of naive text translation, NecroCode embraces Kiro's Spec-Driven Development.
+00:00:02,136 --> 00:00:02,732
+enterprise
 
 5
-00:00:26,500 --> 00:00:32,800
-In our Hall of the Dead, developers can inspect historical production archives or drag and drop any legacy source file directly.
+00:00:02,782 --> 00:00:03,432
+infrastructure
 
 6
-00:00:33,400 --> 00:00:40,200
-NecroCode performs deep AST analysis, calculating cyclomatic rot and flagging critical security hazards like SQL injections.
+00:00:03,593 --> 00:00:04,093
+powering
 
 7
-00:00:40,800 --> 00:00:47,500
-It dynamically formulates formal Kiro specifications—requirements, architecture design, and tasks—before synthesizing code.
+00:00:04,097 --> 00:00:04,597
+banking
 
 8
-00:00:48,200 --> 00:00:54,800
-Watch this 1979 punchcard-era Fortran trajectory simulation resurrect into modern, memory-safe Rust with Tokio and Serde.
+00:00:04,506 --> 00:00:05,156
+mainframes
 
 9
-00:00:55,400 --> 00:01:02,000
-Dangerous GOTO loops and unencapsulated globals are completely eliminated, replaced with pure, testable functions.
+00:00:05,660 --> 00:00:06,160
+airline
 
 10
-00:01:02,800 --> 00:01:07,500
-Here is our core innovation: The Dual-Execution Parity Chamber.
+00:00:06,114 --> 00:00:06,745
+reservation
 
 11
-00:01:08,200 --> 00:01:14,800
-We mathematically certify that resurrected microservices produce 1:1 identical outputs with zero regression.
+00:00:06,795 --> 00:00:07,445
+networks
 
 12
-00:01:15,500 --> 00:01:23,800
-Clicking Run Live Benchmark executes 5,000 real iterations directly in the browser's V8 engine, tracking latency to 0.08 microseconds!
+00:00:07,873 --> 00:00:08,514
+and healthcare
 
 13
-00:01:24,400 --> 00:01:30,200
-Delivering an 11.7x latency speedup and saving 91% RAM.
+00:00:08,564 --> 00:00:09,064
+systems
 
 14
-00:01:31,000 --> 00:01:39,500
-Finally, clicking Export Production Bundle generates a complete deployment package containing Dockerfiles, CI pipelines, and Kiro specs.
+00:00:09,103 --> 00:00:09,603
+relies
 
 15
-00:01:40,200 --> 00:01:45,500
-Bury the rot. Resurrect the logic. Experience NecroCode live on Vercel today.
+00:00:09,532 --> 00:00:10,373
+on decades-old
+
+16
+00:00:10,944 --> 00:00:11,444
+obsolete
+
+17
+00:00:11,483 --> 00:00:12,113
+codebases
+
+18
+00:00:12,163 --> 00:00:12,985
+in COBOL
+
+19
+00:00:13,036 --> 00:00:13,686
+Fortran
+
+20
+00:00:13,797 --> 00:00:15,006
+and vintage C
+
+21
+00:00:15,527 --> 00:00:16,071
+Engineering
+
+22
+00:00:16,121 --> 00:00:17,431
+teams dread modernizing
+
+23
+00:00:17,513 --> 00:00:18,143
+these systems
+
+24
+00:00:18,193 --> 00:00:19,141
+because traditional
+
+25
+00:00:19,191 --> 00:00:20,073
+AI hallucination
+
+26
+00:00:20,245 --> 00:00:21,148
+breaks financial
+
+27
+00:00:21,198 --> 00:00:21,698
+precision
+
+28
+00:00:21,742 --> 00:00:22,347
+and causes
+
+29
+00:00:22,397 --> 00:00:23,047
+catastrophic
+
+30
+00:00:23,204 --> 00:00:23,854
+regressions
+
+31
+00:00:24,822 --> 00:00:25,714
+Meet NecroCode
+
+32
+00:00:26,228 --> 00:00:26,930
+The Spec-Driven
+
+33
+00:00:26,980 --> 00:00:28,049
+Zombie Code Reviver
+
+34
+00:00:28,099 --> 00:00:28,674
+and Parity
+
+35
+00:00:28,724 --> 00:00:29,374
+Engine
+
+36
+00:00:29,571 --> 00:00:30,620
+built for the Kiroween
+
+37
+00:00:30,670 --> 00:00:31,320
+Hackathon
+
+38
+00:00:32,238 --> 00:00:32,738
+Instead
+
+39
+00:00:32,692 --> 00:00:33,192
+of naive
+
+40
+00:00:33,241 --> 00:00:34,234
+text translation
+
+41
+00:00:34,835 --> 00:00:35,455
+NecroCode
+
+42
+00:00:35,505 --> 00:00:36,064
+embraces
+
+43
+00:00:36,114 --> 00:00:37,123
+Kiro's Spec-Driven
+
+44
+00:00:37,173 --> 00:00:37,823
+Development
+
+45
+00:00:38,691 --> 00:00:39,281
+In our Hall of
+
+46
+00:00:39,331 --> 00:00:40,081
+the Dead
+
+47
+00:00:40,198 --> 00:00:40,748
+developers
+
+48
+00:00:40,798 --> 00:00:41,454
+can inspect
+
+49
+00:00:41,504 --> 00:00:42,073
+historical
+
+50
+00:00:42,123 --> 00:00:42,623
+production
+
+51
+00:00:42,647 --> 00:00:43,178
+archives
+
+52
+00:00:43,228 --> 00:00:44,191
+or drag and drop
+
+53
+00:00:44,241 --> 00:00:44,902
+any legacy
+
+54
+00:00:44,952 --> 00:00:46,292
+source file directly
+
+55
+00:00:47,115 --> 00:00:47,745
+NecroCode
+
+56
+00:00:47,795 --> 00:00:48,309
+performs
+
+57
+00:00:48,359 --> 00:00:49,167
+deep Abstract
+
+58
+00:00:49,217 --> 00:00:49,726
+Syntax
+
+59
+00:00:49,776 --> 00:00:50,673
+Tree analysis
+
+60
+00:00:51,163 --> 00:00:51,813
+calculating
+
+61
+00:00:51,884 --> 00:00:52,534
+cyclomatic
+
+62
+00:00:52,690 --> 00:00:53,482
+rot and flagging
+
+63
+00:00:53,532 --> 00:00:54,032
+critical
+
+64
+00:00:53,986 --> 00:00:54,536
+security
+
+65
+00:00:54,586 --> 00:00:55,236
+hazards
+
+66
+00:00:55,534 --> 00:00:56,114
+like SQL
+
+67
+00:00:56,164 --> 00:00:56,714
+injections
+
+68
+00:00:56,764 --> 00:00:58,331
+and stack buffer overflows
+
+69
+00:00:59,309 --> 00:01:00,061
+It dynamically
+
+70
+00:01:00,111 --> 00:01:00,701
+formulates
+
+71
+00:01:00,751 --> 00:01:02,172
+formal Kiro specifications
+
+72
+00:01:02,536 --> 00:01:03,186
+requirements
+
+73
+00:01:03,418 --> 00:01:04,068
+architecture
+
+74
+00:01:04,118 --> 00:01:04,714
+design
+
+75
+00:01:04,764 --> 00:01:05,319
+and tasks
+
+76
+00:01:05,369 --> 00:01:06,397
+before synthesizing
+
+77
+00:01:06,619 --> 00:01:07,119
+a single
+
+78
+00:01:07,078 --> 00:01:08,101
+line of code
+
+79
+00:01:08,706 --> 00:01:09,710
+Watch this 1979
+
+80
+00:01:09,760 --> 00:01:10,260
+1979
+
+81
+00:01:10,279 --> 00:01:11,212
+1979 punchcard-era
+
+82
+00:01:11,347 --> 00:01:11,857
+Fortran
+
+83
+00:01:11,907 --> 00:01:12,533
+trajectory
+
+84
+00:01:12,583 --> 00:01:13,233
+simulation
+
+85
+00:01:13,319 --> 00:01:13,819
+resurrect
+
+86
+00:01:13,802 --> 00:01:14,740
+into modern
+
+87
+00:01:15,003 --> 00:01:15,653
+memory-safe
+
+88
+00:01:15,723 --> 00:01:16,626
+Rust with Tokio
+
+89
+00:01:16,676 --> 00:01:17,497
+and Serde
+
+90
+00:01:18,189 --> 00:01:18,703
+Dangerous
+
+91
+00:01:18,753 --> 00:01:20,240
+GOTO loops and unencapsulated
+
+92
+00:01:20,558 --> 00:01:21,058
+globals
+
+93
+00:01:21,062 --> 00:01:21,742
+are completely
+
+94
+00:01:21,792 --> 00:01:22,442
+eliminated
+
+95
+00:01:22,912 --> 00:01:23,412
+replaced
+
+96
+00:01:23,401 --> 00:01:24,227
+with pure
+
+97
+00:01:24,384 --> 00:01:24,884
+testable
+
+98
+00:01:24,883 --> 00:01:25,383
+functions
+
+99
+00:01:25,428 --> 00:01:27,020
+and strict schema validation
+
+100
+00:01:28,004 --> 00:01:28,755
+Here is our core
+
+101
+00:01:28,805 --> 00:01:29,455
+innovation
+
+102
+00:01:29,904 --> 00:01:30,650
+The Dual-Execution
+
+103
+00:01:31,023 --> 00:01:31,523
+Parity
+
+104
+00:01:31,446 --> 00:01:32,096
+Chamber
+
+105
+00:01:32,828 --> 00:01:33,629
+We mathematically
+
+106
+00:01:33,756 --> 00:01:34,310
+certify
+
+107
+00:01:34,360 --> 00:01:35,153
+that resurrected
+
+108
+00:01:35,203 --> 00:01:35,853
+microservices
+
+109
+00:01:36,135 --> 00:01:36,635
+produce
+
+110
+00:01:36,553 --> 00:01:37,053
+one-to-one
+
+111
+00:01:37,063 --> 00:01:37,582
+identical
+
+112
+00:01:37,632 --> 00:01:38,132
+outputs
+
+113
+00:01:38,075 --> 00:01:39,320
+with zero regression
+
+114
+00:01:40,178 --> 00:01:40,678
+Clicking
+
+115
+00:01:40,591 --> 00:01:41,600
+Run Live Benchmark
+
+116
+00:01:41,650 --> 00:01:42,235
+executes
+
+117
+00:01:42,285 --> 00:01:43,062
+five thousand
+
+118
+00:01:43,112 --> 00:01:43,999
+real iterations
+
+119
+00:01:44,049 --> 00:01:44,549
+directly
+
+120
+00:01:44,548 --> 00:01:45,325
+in the browser's
+
+121
+00:01:45,375 --> 00:01:46,459
+V8 V8 engine
+
+122
+00:01:46,671 --> 00:01:47,171
+tracking
+
+123
+00:01:47,140 --> 00:01:47,710
+wall-clock
+
+124
+00:01:47,760 --> 00:01:48,410
+execution
+
+125
+00:01:48,516 --> 00:01:49,575
+down to zero point
+
+126
+00:01:49,625 --> 00:01:50,865
+zero eight microseconds
+
+127
+00:01:51,037 --> 00:01:51,819
+per operation
+
+128
+00:01:51,869 --> 00:01:52,369
+delivering
+
+129
+00:01:52,377 --> 00:01:53,487
+an eleven point seven
+
+130
+00:01:53,537 --> 00:01:54,374
+times latency
+
+131
+00:01:54,424 --> 00:01:54,924
+speedup
+
+132
+00:01:54,893 --> 00:01:55,443
+and saving
+
+133
+00:01:55,493 --> 00:01:56,043
+ninety-one
+
+134
+00:01:56,093 --> 00:01:56,593
+percent
+
+135
+00:01:56,537 --> 00:01:57,187
+RAM
+
+136
+00:01:57,802 --> 00:01:58,452
+Finally
+
+137
+00:01:58,796 --> 00:01:59,296
+clicking
+
+138
+00:01:59,213 --> 00:01:59,713
+Export
+
+139
+00:01:59,683 --> 00:02:00,183
+Production
+
+140
+00:02:00,232 --> 00:02:01,039
+Bundle generates
+
+141
+00:02:01,089 --> 00:02:01,589
+a complete
+
+142
+00:02:01,628 --> 00:02:02,128
+deployment
+
+143
+00:02:02,162 --> 00:02:02,662
+package
+
+144
+00:02:02,607 --> 00:02:03,107
+containing
+
+145
+00:02:03,131 --> 00:02:03,781
+multi-stage
+
+146
+00:02:03,862 --> 00:02:04,512
+Dockerfiles
+
+147
+00:02:05,182 --> 00:02:05,934
+GitHub Actions
+
+148
+00:02:05,984 --> 00:02:07,027
+CI pipelines
+
+149
+00:02:07,239 --> 00:02:08,178
+unit tests
+
+150
+00:02:08,228 --> 00:02:09,574
+and native Kiro MCP
+
+151
+00:02:09,624 --> 00:02:10,274
+configurations
+
+152
+00:02:11,555 --> 00:02:12,654
+Bury the rot
+
+153
+00:02:13,214 --> 00:02:13,714
+Resurrect
+
+154
+00:02:13,698 --> 00:02:14,444
+the logic
+
+155
+00:02:15,165 --> 00:02:15,815
+Experience
+
+156
+00:02:15,891 --> 00:02:16,491
+NecroCode
+
+157
+00:02:16,541 --> 00:02:18,567
+live on Vercel today
+
