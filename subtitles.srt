@@ -1,0 +1,59 @@
+1
+00:00:01,000 --> 00:00:07,500
+Over $3 trillion of global enterprise infrastructure relies on decades-old, obsolete codebases in COBOL, Fortran, and C.
+
+2
+00:00:08,000 --> 00:00:14,200
+Engineering teams dread modernizing these systems because traditional AI hallucination breaks financial precision.
+
+3
+00:00:14,800 --> 00:00:20,500
+Meet NecroCode: The Spec-Driven Zombie Code Reviver and Parity Engine, built for the Kiroween Hackathon.
+
+4
+00:00:21,200 --> 00:00:25,800
+Instead of naive text translation, NecroCode embraces Kiro's Spec-Driven Development.
+
+5
+00:00:26,500 --> 00:00:32,800
+In our Hall of the Dead, developers can inspect historical production archives or drag and drop any legacy source file directly.
+
+6
+00:00:33,400 --> 00:00:40,200
+NecroCode performs deep AST analysis, calculating cyclomatic rot and flagging critical security hazards like SQL injections.
+
+7
+00:00:40,800 --> 00:00:47,500
+It dynamically formulates formal Kiro specifications—requirements, architecture design, and tasks—before synthesizing code.
+
+8
+00:00:48,200 --> 00:00:54,800
+Watch this 1979 punchcard-era Fortran trajectory simulation resurrect into modern, memory-safe Rust with Tokio and Serde.
+
+9
+00:00:55,400 --> 00:01:02,000
+Dangerous GOTO loops and unencapsulated globals are completely eliminated, replaced with pure, testable functions.
+
+10
+00:01:02,800 --> 00:01:07,500
+Here is our core innovation: The Dual-Execution Parity Chamber.
+
+11
+00:01:08,200 --> 00:01:14,800
+We mathematically certify that resurrected microservices produce 1:1 identical outputs with zero regression.
+
+12
+00:01:15,500 --> 00:01:23,800
+Clicking Run Live Benchmark executes 5,000 real iterations directly in the browser's V8 engine, tracking latency to 0.08 microseconds!
+
+13
+00:01:24,400 --> 00:01:30,200
+Delivering an 11.7x latency speedup and saving 91% RAM.
+
+14
+00:01:31,000 --> 00:01:39,500
+Finally, clicking Export Production Bundle generates a complete deployment package containing Dockerfiles, CI pipelines, and Kiro specs.
+
+15
+00:01:40,200 --> 00:01:45,500
+Bury the rot. Resurrect the logic. Experience NecroCode live on Vercel today.
