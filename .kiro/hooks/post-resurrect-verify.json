@@ -1,0 +1,12 @@
+{
+  "name": "PostResurrectVerify",
+  "description": "Triggered after code resurrection to verify test execution and logic parity",
+  "event": "PostToolUse",
+  "matcher": {
+    "tool": "resurrect_code"
+  },
+  "action": {
+    "type": "command",
+    "command": "npm run test:parity -- --silent"
+  }
+}

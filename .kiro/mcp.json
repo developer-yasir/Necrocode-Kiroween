@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "necrocode": {
+      "command": "node",
+      "args": ["dist/mcp.js"],
+      "env": {
+        "NODE_ENV": "production"
+      },
+      "description": "NecroCode Spec-Driven Legacy Modernizer & Parity Engine for Kiroween"
+    }
+  }
+}

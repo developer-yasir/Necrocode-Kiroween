@@ -1,0 +1,12 @@
+{
+  "name": "LintOnSave",
+  "description": "Automatically validates code quality and formatting upon file save",
+  "event": "PostFileSave",
+  "matcher": {
+    "filePattern": "**/*.{ts,tsx,js,jsx}"
+  },
+  "action": {
+    "type": "agent",
+    "prompt": "Inspect the saved file for strict type safety, zero hallucinated imports, and compliance with .kiro/steering/architecture.md."
+  }
+}
